@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate CI-only fixtures (empty .git husk + big-root bulk)
+        run: |
+          python brain-index/ci_helpers.py husk
+          python brain-index/ci_helpers.py big-root
+
+      - name: Build the FTS5 index over the synthetic corpus
+        run: python brain-index/brain.py build --full
+
+      - name: Story 1 regression check -- empty .git husk must not hide its file
+        run: python brain-index/ci_helpers.py verify-husk
+
+      - name: classify() rule-ordering + exclude_suffixes tests
+        run: python brain-index/test-classify-rules.py
+
+      - name: AND -> OR fallback pure-function tests
+        run: python brain-index/test-or-fallback.py
+
+      - name: Generate the known-broken index (coverage-gate negative control)
+        run: python brain-index/ci_helpers.py broken-db
+
+      - name: Coverage-gate test (must fire on the broken index, stay clean on the live one)
+        run: python brain-index/test-coverage-gate.py --broken brain-index/brain.db.broken
+
+      - name: Story 2 end-to-end demo -- OR-fallback through the real search CLI
+        run: python brain-index/ci_helpers.py verify-or-fallback
+
+      - name: smoke-find search-waterfall demo
+        run: python brain-index/smoke-find.py

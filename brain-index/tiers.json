@@ -1,0 +1,27 @@
+{
+  "tiers": {
+    "core":  { "weight": 2.0, "label": "personal-knowledge core" },
+    "notes": { "weight": 2.0, "label": "curated durable notes" },
+    "docs":  { "weight": 1.0, "label": "reference material" },
+    "code":  { "weight": 0.8, "label": "project docs" }
+  },
+  "exclude_dirs": [".git", "node_modules", "__pycache__", "venv", ".venv"],
+  "doctor": {
+    "cutoff": "2026-01-01",
+    "record_dirs": ["records"],
+    "generated_dirs": [],
+    "handoff_dir": "handoffs",
+    "claude_ref_ignore": [],
+    "root_allowlist": ["GOVERNANCE.md", "MAP.md", "README.md"]
+  },
+  "rules": [
+    { "prefix": "records/keep/",    "tier": "notes", "purpose": "curated picks -- must win over the broader records/ skip listed below it" },
+    { "prefix": "records/archive/", "tier": "notes", "exclude_suffixes": ["-raw.md"], "purpose": "durable write-ups; verbatim raw logs excluded (same escape hatch as the real tiers.json)" },
+    { "prefix": "records/scratch/", "tier": "notes", "purpose": "no suffix exclusion here -- proves other rules are unaffected by the escape hatch" },
+    { "prefix": "records/",         "tier": "skip",  "purpose": "everything else under records/ is noise" },
+    { "prefix": "docs/",            "tier": "docs",  "purpose": "reference material" },
+    { "prefix": "projects/",        "tier": "code",  "purpose": "project docs" },
+    { "prefix": "brain-index/",     "tier": "skip",  "purpose": "the tool's own folder is never self-indexed" },
+    { "prefix": "",                 "tier": "core",  "purpose": "root governance notes (catch-all, must stay last -- longest/most-specific prefixes are listed first)" }
+  ]
+}

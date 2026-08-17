@@ -1,0 +1,9 @@
+brain-index/brain.db
+brain-index/brain.db.broken
+brain-index/usage.log
+brain-index/nightly-build.log
+brain-index/_extracted/
+big-root/
+records/keep/husk-project/
+__pycache__/
+*.pyc
