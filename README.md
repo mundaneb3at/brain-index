@@ -1,5 +1,11 @@
 # brain-index
 
+<!-- mobile-diagram -->
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagram-mobile-dark.svg">
+  <img src="docs/diagram-mobile-light.svg" width="360" alt="Local text search example">
+</picture></p>
+
 A stdlib-only Python CLI (`brain.py`) that builds a local SQLite FTS5/BM25
 search index over a personal markdown workspace -- no dependencies, no API
 calls, no embeddings. Point it at a folder of notes and get fast, ranked,

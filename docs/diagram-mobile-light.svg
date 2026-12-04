@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="252" viewBox="0 0 360 252" role="img" aria-label="Local text search example">
+<title>Local text search example</title>
+<rect width="360" height="252" rx="14" fill="#f4f8fc"/>
+<rect x="24" y="18" width="312" height="52" rx="9" fill="#ffffff" stroke="#486589" stroke-width="2"/>
+<text x="180.0" y="50.0" fill="#21334b" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Invented notes</text>
+<path d="M180.0 74V90" stroke="#486589" stroke-width="2.5"/>
+<path d="M174.0 88L180.0 97L186.0 88Z" fill="#486589"/>
+<rect x="24" y="100" width="312" height="52" rx="9" fill="#ffffff" stroke="#486589" stroke-width="2"/>
+<text x="180.0" y="132.0" fill="#21334b" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Query word index</text>
+<path d="M180.0 156V172" stroke="#486589" stroke-width="2.5"/>
+<path d="M174.0 170L180.0 179L186.0 170Z" fill="#486589"/>
+<rect x="24" y="182" width="312" height="52" rx="9" fill="#ffffff" stroke="#486589" stroke-width="2"/>
+<text x="180.0" y="214.0" fill="#21334b" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Open matching note</text>
+</svg>
