@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-labelledby="title description">
+  <title id="title">Brain Index — Local Text Search</title>
+  <desc id="description">Local notes feed a case-insensitive word index that returns the matching title and passage.</desc>
+  <rect width="600" height="420" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="300" y="40" fill="#0f1115" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Brain Index — Local Word Lookup</text>
+  <rect x="200" y="52" width="200" height="3" rx="1.5" fill="#22d3ee"/>
+
+  <rect x="36" y="72" width="528" height="84" rx="12" fill="#ffffff" stroke="#0891b2" stroke-width="2"/>
+  <rect x="36" y="72" width="8" height="84" rx="4" fill="#22d3ee"/>
+  <text x="64" y="106" fill="#0f1115" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">1. Local Notes</text>
+  <text x="64" y="135" fill="#334155" font-family="system-ui, -apple-system, sans-serif" font-size="16">Markdown files across folders with forgotten titles</text>
+
+  <path d="M300 156 V178" fill="none" stroke="#0891b2" stroke-width="3"/>
+  <path d="M292 174 L300 185 L308 174 Z" fill="#0891b2"/>
+
+  <rect x="36" y="186" width="528" height="84" rx="12" fill="#ffffff" stroke="#0891b2" stroke-width="2"/>
+  <rect x="36" y="186" width="8" height="84" rx="4" fill="#22d3ee"/>
+  <text x="64" y="220" fill="#0f1115" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">2. Query Local Word Index</text>
+  <text x="64" y="249" fill="#334155" font-family="system-ui, -apple-system, sans-serif" font-size="16">Case-insensitive exact-word lookup with zero cloud</text>
+
+  <path d="M300 270 V292" fill="none" stroke="#b45309" stroke-width="3"/>
+  <path d="M292 288 L300 299 L308 288 Z" fill="#b45309"/>
+
+  <rect x="36" y="300" width="528" height="84" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+  <rect x="36" y="300" width="8" height="84" rx="4" fill="#fbbf24"/>
+  <text x="64" y="334" fill="#92400e" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">3. Matching Title + Passage</text>
+  <text x="64" y="363" fill="#334155" font-family="system-ui, -apple-system, sans-serif" font-size="16">Jump directly to the source note and context line</text>
+</svg>
